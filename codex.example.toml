@@ -1,0 +1,11 @@
+# Добавьте этот блок в личный config.toml Codex.
+# Подставьте полный путь к server.mjs на своём компьютере.
+# Если клиент не находит node, укажите полный путь к исполняемому файлу.
+# Перед запуском клиента задайте обе переменные в его окружении.
+[mcp_servers.lifehub]
+command = "node"
+args = ["/absolute/path/to/lifehub-mcp/server.mjs"]
+env_vars = ["LIFEHUB_MCP_URL", "LIFEHUB_MCP_TOKEN"]
+enabled_tools = ["list_tasks"]
+startup_timeout_sec = 10
+tool_timeout_sec = 15

@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+.npmrc
+.mcp.json
+mcp.json
+config.toml
+.codex/
+*.local.*
+*.log
+*.key
+*.pem
+*.p12
+*.db*
+*.sqlite*
+*.zip
+.DS_Store
